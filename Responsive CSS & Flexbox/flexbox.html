@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox</title>
+    <link rel="stylesheet" href="styles/css-flexbox.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="header">
+        <h1>Flexbox</h1>
+        <img src="flex diagram.png" alt="flex diagram">
+    </div>
+    <section class="container">
+        <span><b>flex-direction</b>: row|row-reverse|column|column-reverse</span>
+        <section style="display:flex; flex-direction: row-reverse;">
+            <div style="background-color: #2F4858;"></div>
+            <div style="background-color: #33658A;"></div>
+            <div style="background-color: #86BBD8;"></div>
+            <div style="background-color: #F6AE2D;"></div>
+            <div style="background-color: #F26419;"></div>
+        </section>
+    </section>
+    <section class="container">
+        <span><b>justify-content</b>: flex-start|flex-end|center|space-between|space-around|space-evenly</span>
+        <section style="display:flex; flex-direction: row; justify-content: space-between;">
+            <div style="background-color: #2F4858;"></div>
+            <div style="background-color: #33658A;"></div>
+            <div style="background-color: #86BBD8;"></div>
+            <div style="background-color: #F6AE2D;"></div>
+            <div style="background-color: #F26419;"></div>
+        </section>
+    </section>
+    <section class="container">
+        <span><b>flex-wrap</b>: wrap|wrap-reversed|nowrap</span>
+        <section
+            style="width: 250px; display:flex; flex-direction: row; flex-wrap: wrap; justify-content: space-between;">
+            <div style="background-color: #2F4858;"></div>
+            <div style="background-color: #33658A;"></div>
+            <div style="background-color: #86BBD8;"></div>
+            <div style="background-color: #F6AE2D;"></div>
+            <div style="background-color: #F26419;"></div>
+        </section>
+    </section>
+    <section class="container">
+        <span><b>align-items</b>: flex-start|flex-end|center|baseline</span>
+        <section
+            style="height: 200px; display:flex; flex-direction: column; flex-wrap: wrap; align-items: center; justify-content: center;">
+            <div style="background-color: #2F4858;"></div>
+            <div style="background-color: #33658A;"></div>
+            <div style="background-color: #86BBD8;"></div>
+            <div style="background-color: #F6AE2D;"></div>
+            <div style="background-color: #F26419;"></div>
+        </section>
+    </section>
+    <section class="container">
+        <span><b>align-content</b>: flex-start|flex-end|center|space-between|space-around|space-evenly</span>
+        <section
+            style="height: 200px; display:flex; flex-direction: column; flex-wrap: wrap; align-items: center; justify-content: center; align-content: center">
+            <div style="background-color: #2F4858;"></div>
+            <div style="background-color: #33658A;"></div>
+            <div style="background-color: #86BBD8;"></div>
+            <div style="background-color: #F6AE2D;"></div>
+            <div style="background-color: #F26419;"></div>
+        </section>
+    </section>
+    <section class="container">
+        <span><b>align-self</b>: flex-start|flex-end|center</span>
+        <section
+            style="height: 200px; display:flex; flex-direction: row; flex-wrap: wrap; align-items: flex-start; justify-content: center;">
+            <div style="background-color: #2F4858; align-self: center;"></div>
+            <div style="background-color: #33658A; align-self: flex-end;"></div>
+            <div style="background-color: #86BBD8; align-self: center;"></div>
+            <div style="background-color: #F6AE2D;"></div>
+            <div style="background-color: #F26419; align-self: center;"></div>
+        </section>
+    </section>
+</body>
+
+</html>
